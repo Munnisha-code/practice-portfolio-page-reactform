@@ -13,9 +13,9 @@ function FeedbackForm() {
     }));
   };
      return (
-          <div style={{ textAlign: "center", marginTop: "20px", backgroundcolor: "#6a8d62", }}>
+          <div  className = "container">
 
-            <form>
+            <form className = "feedbackform">
                 <label>
                      Name:
                        <input
@@ -24,7 +24,7 @@ function FeedbackForm() {
                             value={formData.name}
                             onChange={handleChange}
                        />
-                </label> <br /><br />
+                </label> <br/><br />
 
       
               <label>
@@ -35,7 +35,7 @@ function FeedbackForm() {
                           value={formData.email}
                           onChange={handleChange}
                     />
-              </label>  <br /><br />
+              </label>  <br/><br />
 
              <label>
                    Feedback:
@@ -46,7 +46,10 @@ function FeedbackForm() {
                     rows="4"
                     cols="40"
                  />
-              </label>
+              </label> <br/><br/>
+
+            <button type ="submit"> Submit Form </button>
+
             </form>
           </div>
   );
